@@ -19,6 +19,7 @@ Data visualization on the relationship of GDP and Olympic success through an int
 
 # Wireframes
 ![Wireframe](https://drive.google.com/file/d/1E8TxeDV-PZDw6QWRftthdYRN1Sf3JkX8/view?usp=sharing)
+https://drive.google.com/file/d/1E8TxeDV-PZDw6QWRftthdYRN1Sf3JkX8/view?usp=sharing
 
 # Architecture and Technologies
 * HTML, CSS, JS, D3
